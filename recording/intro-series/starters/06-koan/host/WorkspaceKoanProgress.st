@@ -1,0 +1,1 @@
+KoanRunner progressStore: KoanProgressStore inMemory
