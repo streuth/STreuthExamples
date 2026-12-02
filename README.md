@@ -121,6 +121,12 @@ so the checked-in overview and STreuthBrowser's live SVG pane share one source.
 The sequence should grow only when each new example teaches one additional idea
 without requiring a tour of the whole language.
 
+## Unnumbered tutorials
+
+[Reviewing changes in STreuthBrowser](examples/reviewing_changes/README.md) uses a disposable
+workset to compare an editor draft with disk or Git, recover from an external edit,
+and check exactly what Apply and Save change.
+
 ## Contributing
 
 Start experimental work in your own `STreuthWorkspace`, then propose a focused,
