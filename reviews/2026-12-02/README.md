@@ -41,6 +41,13 @@ The [original step-by-step worksheet](walkthrough.html) preserves the walkthroug
 | CATALOG | Open · engineering verification | Archived Browser Catalog harnesses | Refresh the three harnesses against current head and record the result; review thumbnail and timing evidence in the Browser checkpoint. |
 | EMBED | Open · design | Task 100 and historical mobile experiments | Evaluate the standalone playground before choosing an embedding API. Review the Gluon spike as a historical alternative to the Codename One host. |
 
+## UI review observations · December 2
+
+On macOS, Mark reviewed the dark three-Workset rename proposal from STreuthBrowser
+`04f47aa`. The pane boundaries stayed clear while tabbing between controls, and
+Mark identified `html/Use.st` line 1 as the approval blocker. UI remains open for
+the large refactor, light theme and comparison windows.
+
 ## Hands-on checks already observed
 
 These observations were made December 1 on the desktop comparison build and, for the return, a physical iPad. The dark file-picker screenshot was accepted for clarity. The wider visual review remains open under UI.
