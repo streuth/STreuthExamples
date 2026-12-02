@@ -127,6 +127,10 @@ without requiring a tour of the whole language.
 workset to compare an editor draft with disk or Git, recover from an external edit,
 and check exactly what Apply and Save change.
 
+## Project review checkpoints
+
+[December 2 review register](reviews/2026-12-02/README.md) tracks hands-on checks, experiments and design decisions across the STreuth repositories.
+
 ## Contributing
 
 Start experimental work in your own `STreuthWorkspace`, then propose a focused,

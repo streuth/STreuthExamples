@@ -1,0 +1,56 @@
+# STreuth review register · December 2, 2026
+
+STreuth documentation © 2026 Mark Kimberly Howe, licensed under CC BY-SA 4.0.
+
+This register tracks the work that still needs a decision or a hands-on check after it reaches the default branches. Mark can report a result using the ID below. Record the build or commit, platform, observation and date in the corresponding row. A failed check stays open with a link to the follow-up. When Mark accepts the result, commit the updated register and link any implementation or issue closed by that review.
+
+## Repository handoffs
+
+The repository records contain original commit IDs, test scope, retained alternatives and individual remaining checks. They supplement this register when reviewing a specific change.
+
+| Repository | Published work and review record |
+|---|---|
+| STreuth (`master`) | [Runtime, debugger, performance experiments, Pair design and roadmap](https://github.com/streuth/STreuth/blob/master/doc/review-checkpoints/2026-12-02.md). The integrated runtime is `54dcf52`; the recovery and proposals checkpoint is `ff5f5cb`. |
+| STreuthBrowser (`main`) | [Combined Browser checkpoint](https://github.com/streuth/STreuthBrowser/blob/main/doc/BROWSER_REVIEW_CHECKPOINT.md) and [design studies](https://github.com/streuth/STreuthBrowser/tree/main/doc/design). The feature and design checkpoint is `85455b0`; the packaging and draft Linux harness checkpoint is `04f47aa`. Compare the proposed validation table and opened-change view against the tested native windows. |
+| STreuthWorkspace (`main`) | [Pair experiments and earlier Workspace checks](https://github.com/streuth/STreuthWorkspace/blob/main/CHECKPOINT_REVIEW.md), checkpoint `b693962`. TaskManager's live tracked revision 387 and ID registry already matched the default branch. |
+| iSTreuth (`main`) | [Mobile checkpoint](https://github.com/streuth/iSTreuth/blob/main/REVIEW-CHECKPOINT.md), `b6b853f`. Includes core feature ports, focus work, Independent Counter and the separate historical Gluon prototype. |
+| STreuthExamples (`main`) | [Intro video handoff](../../recording/intro-series/REVIEW.md), `ad80c95`, and the [unnumbered diff tutorial](../../examples/reviewing_changes/README.md), `1485114`. The guarded-visitor release branch has the same two lesson files as published `c02becd`. |
+
+The [original step-by-step worksheet](walkthrough.html) preserves the walkthrough and expected results. Open the HTML locally to use its checkboxes. The register below records which checks have since passed.
+
+## Next reviews for Mark
+
+| ID | State | What to review | Acceptance check |
+|---|---|---|---|
+| UI | Open · design pass complete | Desktop rename and disk, Git and iPad comparison windows | At normal window size, identify the front window, each pane, the focused control, the selected file and any blocking line. Try a large refactor with long paths and mixed validation results. Find the reason for blocked approval, then expand diagnostics. Check in dark and light themes. |
+| SAVE | Open · updated UI | Disk conflict recovery | In a disposable document, save 10, draft 24, then change disk to 99 externally. Save should show a dialog. Review the differences and deliberately save 24 over the reviewed 99. A further disk edit should be caught. Repeat from Save All with a different tab active. |
+| KOAN | On hold until Mark has an uninterrupted session | Packaged desktop catalogue, lesson 35, tutorials and learner state | Copy the entire koans folder into a disposable workspace. Launch the catalogue, find 41 lessons with 14 followed by 16, save a draft in 08, and pass 35 using the SVG repair. Restart and check both states. Reset only the practice 35 and check that its earned pass persists. Run the ordinary guided IDE tour and find the nine tutorials. |
+| HOSTS | On hold until Mark schedules the runners | Native Windows and Linux packaged lessons | Run all 41 offline starters and repairs from each packaged Browser, record versions and results, and check writable workspace isolation. The existing macOS run is [listed by lesson](offline-koan-macos.tsv). |
+| IPAD | Open · physical device | Preview scrolling and Logitech keyboard | Send the [touch](fixtures/PreviewScroll.st) and [keyboard](fixtures/PreviewScrollKeyboard.st) sources as separate practice Worksets. In split view and App Mode, tap the jump link, then activate the action twice. Verify counts 0 → 1 → 2 and stable scroll and focus. On the keyboard use plain Return twice without tapping between presses. Also check Cmd+S, Cmd+F, Cmd+G, Shift+Cmd+G and modifier handling. |
+| NOTICES | Open | Mobile offline Licenses screen and distribution decisions | Turn off networking, open Licenses from the workspace footer, read the notices and close back to the same unsaved draft. Review the mobile repository's outstanding source-companion and distribution questions before a release. |
+| PAIR | Open · experiment | Decision visualizer, shared route and FSM result history | Run inputs 4 and 6 for −92 and 112. Follow the true and false edges to shared at 10 and done at 20. Run the [dispatch example](fixtures/DispatchExample.st). Distinguish a matched self-transition from an unmatched input at the same state. In the chained history distinguish the second outcome's nil payload from the list-ending nil. |
+| CORE | Open · semantics read-through | Inclusive slices, FSM result and separate runtime experiments | Try `{10, 20, 30, 40} from: 2 to: 4` and `from: 2 to: 2`, expecting three items and one item. Read the [dispatch example](fixtures/DispatchExample.st) on desktop or iSTreuth. Check the core repository handoff for experimental debugger and allocation paths before promoting any. |
+| APP | Open · prototype | Independent Counter | Launch the sample directly in the simulator, tap twice for 0 → 1 → 2, terminate and reopen for 0. Confirm that it makes sense as a standalone app. |
+| VIDEO | Parked for Mark | Intro series and rehearsal | Read the [recording handoff](../../recording/intro-series/REVIEW.md), rehearse the first two recordings in disposable workspaces, then decide the next slice. |
+| IDEAS | Open · proposals | Find in Tree, iPad version and transfer feedback | Review the Browser and core roadmaps. Evaluate a finder on a collapsed folder, a distinct connection-versus-version message, and a visible indication that a returned Workset is ready to review on the Mac. |
+| DEBUG | Open | Recursive Pair preview | Pause at the recursive fold. Inspect the rebuilt eight-leaf value, an independent closure and an intentionally over-budget expression. A historical shared-budget patch reproduces a failure. |
+| PERF | Open · implementation choice | Runtime experiments | Review compact parameter and guard-dispatch alternatives against the published runtime. Compare allocation and CPU separately and assess the complexity of lexical writes, captures and Env lifetime before choosing a default. |
+| EARLY | Open · known failure | Historical Pair evaluator | The early evaluator reproduces a Block guard failure at line 12. Inspect that callback and decide whether to repair it or retain it as a historical experiment. |
+| TOOLS | Open | Workspace tool and catalogue experiments | Try TaskManager navigation and exit/recovery using a disposable store. Review packaged Linux Video Catalog startup, thumbnails and selection; check HTML demo forms in the IDE. |
+| NATIVE | Open · engineering verification | Integrated native mobile profile | Run the Codename One gate and translated Core+ verifier on the same candidate, and record the test and probe counts. See the mobile checkpoint for earlier simulator coverage. |
+| CATALOG | Open · engineering verification | Archived Browser Catalog harnesses | Refresh the three harnesses against current head and record the result; review thumbnail and timing evidence in the Browser checkpoint. |
+| EMBED | Open · design | Task 100 and historical mobile experiments | Evaluate the standalone playground before choosing an embedding API. Review the Gluon spike as a historical alternative to the Codename One host. |
+
+## Hands-on checks already observed
+
+These observations were made December 1 on the desktop comparison build and, for the return, a physical iPad. The dark file-picker screenshot was accepted for clarity. The wider visual review remains open under UI.
+
+| Workflow | Evidence |
+|---|---|
+| Disk preview, Apply and Save | Disk 10, draft 14, proposed result 18. Apply placed 18 in the editor and disk stayed 10. Explicit Save wrote 18. |
+| External edit protection | Disk changed from 18 to 99 while the editor held 24. Both stale Apply and Save were blocked. Disk remained 99 and the draft remained 24. |
+| Git file and Workset | HEAD/index 10, disk 20, draft 30. The workset also showed Other at 1 → 2. Applying 40 updated only the selected editor. Save wrote 40 to Main. Both index entries stayed at 10 and 1. |
+| Returned iPad Workset | Sent original 10, Mac draft 30, returned iPad 20. Close preserved 30. Apply put 20 in the editor and disk stayed 10 until Save. Receiving again from another Workset reopened the sent Workset by receipt and preserved the unrelated unsaved draft of 3. |
+| Cross-Workset rename | Provider and two callers passed before and after. A same-line disk edit blocked approval and selected the HTML caller. After removing that overlap, the separate console comment staged and survived revalidation. Approval changed only editor buffers. Save All wrote the new selector, preserved the comment and both saved callers passed. |
+
+The [unnumbered tutorial](../../examples/reviewing_changes/README.md) recreates the disk and Git checks. [The SVG repair for 35](fixtures/svg-repair.st) is a reference solution for a disposable lesson copy.
