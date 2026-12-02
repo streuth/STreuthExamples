@@ -45,8 +45,13 @@ The [original step-by-step worksheet](walkthrough.html) preserves the walkthroug
 
 On macOS, Mark reviewed the dark three-Workset rename proposal from STreuthBrowser
 `04f47aa`. The pane boundaries stayed clear while tabbing between controls, and
-Mark identified `html/Use.st` line 1 as the approval blocker. UI remains open for
-the large refactor, light theme and comparison windows.
+Mark identified `html/Use.st` line 1 as the approval blocker.
+
+In the dark 12-Workset proposal, Mark identified Partner metadata and Description
+index as blockers and Export console as an existing failure. Mark suggested a
+thin red outline around each blocking row to make it easier to spot across the
+table. The outline is a design suggestion. UI remains open for expanded
+diagnostics, light-theme checks and the comparison windows.
 
 ## Hands-on checks already observed
 
