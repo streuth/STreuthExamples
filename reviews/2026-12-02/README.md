@@ -55,8 +55,12 @@ table. The outline is a design suggestion.
 From the Partner metadata row, Mark found that the original run passed and
 the renamed run failed at `PartnerImport.st:87` because `LegacyClip` did
 not understand `fresh:`. He reached that diagnostic without scrolling through
-other Worksets, but had to scroll inside Details to read most of it. Detail
-pane sizing, light-theme checks and the comparison windows remain open.
+other Worksets, but had to scroll inside Details to read most of it.
+
+In Light, Description index stayed selected when Mark pressed Tab and the
+blue focus outline moved to the next control. Mark identified that the run
+passed before the rename and timed out after 30 seconds while indexing fixtures
+afterward. The Details pane sizing issue and comparison-window checks remain open.
 
 ## Hands-on checks already observed
 
