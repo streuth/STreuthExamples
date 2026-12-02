@@ -50,8 +50,13 @@ Mark identified `html/Use.st` line 1 as the approval blocker.
 In the dark 12-Workset proposal, Mark identified Partner metadata and Description
 index as blockers and Export console as an existing failure. Mark suggested a
 thin red outline around each blocking row to make it easier to spot across the
-table. The outline is a design suggestion. UI remains open for expanded
-diagnostics, light-theme checks and the comparison windows.
+table. The outline is a design suggestion.
+
+From the Partner metadata row, Mark found that the original run passed and
+the renamed run failed at `PartnerImport.st:87` because `LegacyClip` did
+not understand `fresh:`. He reached that diagnostic without scrolling through
+other Worksets, but had to scroll inside Details to read most of it. Detail
+pane sizing, light-theme checks and the comparison windows remain open.
 
 ## Hands-on checks already observed
 
