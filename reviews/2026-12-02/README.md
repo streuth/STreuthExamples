@@ -65,7 +65,8 @@ afterward. The Details pane sizing issue and comparison-window checks remain ope
 In the disk recovery mockup, Mark correctly predicted both outcomes from the
 button labels. Choosing Editor and saving would write 24 to disk. Choosing Disk
 and applying would put 99 in the editor with 99 still on disk. He left both
-actions unclicked. The live SAVE check remains open.
+actions unclicked. Mark also found the “Save was blocked” banner very clear.
+The live SAVE check remains open.
 
 ## Hands-on checks already observed
 
