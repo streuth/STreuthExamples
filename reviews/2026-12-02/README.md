@@ -93,11 +93,15 @@ While it was open, disk changed to 100. Save Editor Version to Disk then
 asked Mark to reopen the comparison. He still saw 25 in the editor, and an
 independent read confirmed 100 on disk before reopening.
 
+On the Apply retry, the editor held 26 and disk held 100. Mark selected Disk,
+saw 100 in the preview, clicked “Apply 1 change to editor”, and saw 100 in
+the main editor. An independent read found 100 still on disk. The editor's
+saved/unsaved indicator was not reported.
+
 Mark requested stronger contrast between Disk and Editor and clearer pane
 boundaries. Put “The result matches your editor draft” beside “Preview or
 edit result”, and put the disk-write explanation directly under the Save
-button on the right. Visual acceptance, the changed-result route, and Save All
-from another tab remain open.
+button on the right. Visual acceptance and Save All from another tab remain open.
 
 ## Hands-on checks already observed
 
