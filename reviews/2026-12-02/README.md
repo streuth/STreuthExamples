@@ -80,6 +80,21 @@ the Mac edit. Both versions changed line 1 of `html/Use.st`. With Returned
 iPad selected, Mark correctly read the proposed Mac editor line as
 `Object assert: ((Base fresh: 2) == 12)`. This was a preview check.
 
+## Live Save review · December 2
+
+In LiveSaveReview, Main.st started at 10. With 24 in the editor and 99 on
+disk, Save opened the conflict dialog and disk still held 99. Keep Editing
+preserved the unsaved 24. Review Differences showed Disk 99 and Editor 24.
+Mark clicked Save Editor Version to Disk and saw the editor marked saved.
+An independent read confirmed 24 on disk.
+
+Mark requested stronger contrast between Disk and Editor and clearer pane
+boundaries. Put “The result matches your editor draft” beside “Preview or
+edit result”, and put the disk-write explanation directly under the Save
+button on the right. Visual acceptance, a second external edit while the
+comparison is open, the changed-result route, and Save All from another tab
+remain open.
+
 ## Hands-on checks already observed
 
 These observations were made December 1 on the desktop comparison build and, for the return, a physical iPad. The dark file-picker screenshot was accepted for clarity. The wider visual review remains open under UI.
