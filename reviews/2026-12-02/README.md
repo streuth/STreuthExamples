@@ -23,7 +23,7 @@ The [original step-by-step worksheet](walkthrough.html) preserves the walkthroug
 | ID | State | What to review | Acceptance check |
 |---|---|---|---|
 | UI | Open · design pass complete | Desktop rename and disk, Git and iPad comparison windows | At normal window size, identify the front window, each pane, the focused control, the selected file and any blocking line. Try a large refactor with long paths and mixed validation results. Find the reason for blocked approval, then expand diagnostics. Check in dark and light themes. |
-| SAVE | Open · updated UI | Disk conflict recovery | In a disposable document, save 10, draft 24, then change disk to 99 externally. Save should show a dialog. Review the differences and deliberately save 24 over the reviewed 99. A further disk edit should be caught. Repeat from Save All with a different tab active. |
+| SAVE | Passed · live macOS review | Disk conflict recovery | In a disposable document, save 10, draft 24, then change disk to 99 externally. Save should show a dialog. Review the differences and deliberately save 24 over the reviewed 99. A further disk edit should be caught. Repeat from Save All with a different tab active. |
 | KOAN | On hold until Mark has an uninterrupted session | Packaged desktop catalogue, lesson 35, tutorials and learner state | Copy the entire koans folder into a disposable workspace. Launch the catalogue, find 41 lessons with 14 followed by 16, save a draft in 08, and pass 35 using the SVG repair. Restart and check both states. Reset only the practice 35 and check that its earned pass persists. Run the ordinary guided IDE tour and find the nine tutorials. |
 | HOSTS | On hold until Mark schedules the runners | Native Windows and Linux packaged lessons | Run all 41 offline starters and repairs from each packaged Browser, record versions and results, and check writable workspace isolation. The existing macOS run is [listed by lesson](offline-koan-macos.tsv). |
 | IPAD | Open · physical device | Preview scrolling and Logitech keyboard | Send the [touch](fixtures/PreviewScroll.st) and [keyboard](fixtures/PreviewScrollKeyboard.st) sources as separate practice Worksets. In split view and App Mode, tap the jump link, then activate the action twice. Verify counts 0 → 1 → 2 and stable scroll and focus. On the keyboard use plain Return twice without tapping between presses. Also check Cmd+S, Cmd+F, Cmd+G, Shift+Cmd+G and modifier handling. |
@@ -66,7 +66,7 @@ In the disk recovery mockup, Mark correctly predicted both outcomes from the
 button labels. Choosing Editor and saving would write 24 to disk. Choosing Disk
 and applying would put 99 in the editor with 99 still on disk. He left both
 actions unclicked. Mark also found the “Save was blocked” banner very clear.
-The live SAVE check remains open.
+The subsequent live check is recorded below.
 
 In the Git Workset diff mockup, Mark found the file dropdown obvious. With
 HEAD selected for `html/Use.st`, he expected Apply to Editor to replace
@@ -101,8 +101,10 @@ saved/unsaved indicator was not reported.
 With Other.st active and an unsaved Main.st draft of 101, Save All named
 Main.st in the conflict dialog. Review Differences opened Main.st with Editor
 101 and Disk 102. An independent read while the comparison was open confirmed
-Main.st still contained 102 and Other.st still contained 1. Saving the reviewed
-draft from this comparison remains to be checked.
+Main.st still contained 102 and Other.st still contained 1. Mark selected
+Editor, saw `let size := 101` in the preview and clicked Save Editor Version
+to Disk. A fresh read confirmed `let size := 101` in Main.st and
+`let other := 1` in Other.st. This completes the live SAVE check.
 
 Mark requested stronger contrast between Disk and Editor and clearer pane
 boundaries. Put “The result matches your editor draft” beside “Preview or
