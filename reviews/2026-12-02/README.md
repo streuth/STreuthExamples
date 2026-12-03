@@ -62,6 +62,11 @@ blue focus outline moved to the next control. Mark identified that the run
 passed before the rename and timed out after 30 seconds while indexing fixtures
 afterward. The Details pane sizing issue and comparison-window checks remain open.
 
+In the disk recovery mockup, Mark correctly predicted both outcomes from the
+button labels. Choosing Editor and saving would write 24 to disk. Choosing Disk
+and applying would put 99 in the editor with 99 still on disk. He left both
+actions unclicked. The live SAVE check remains open.
+
 ## Hands-on checks already observed
 
 These observations were made December 1 on the desktop comparison build and, for the return, a physical iPad. The dark file-picker screenshot was accepted for clarity. The wider visual review remains open under UI.
