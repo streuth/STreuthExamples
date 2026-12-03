@@ -73,6 +73,12 @@ HEAD selected for `html/Use.st`, he expected Apply to Editor to replace
 `fresh:` with `old:` in that editor buffer only, preserving disk and staging.
 He left Apply unclicked.
 
+In the iPad return mockup, Mark identified the sent selector and argument
+(`old: 2`), the returned edit (`fresh: 2`), and the Mac's changed value with
+the original selector. He saw that Apply was disabled and attributed it to
+the Mac edit. Both versions changed line 1 of `html/Use.st`; the explicit
+choice and proposed result still need review.
+
 ## Hands-on checks already observed
 
 These observations were made December 1 on the desktop comparison build and, for the return, a physical iPad. The dark file-picker screenshot was accepted for clarity. The wider visual review remains open under UI.
