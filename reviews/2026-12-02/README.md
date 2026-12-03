@@ -76,8 +76,9 @@ He left Apply unclicked.
 In the iPad return mockup, Mark identified the sent selector and argument
 (`old: 2`), the returned edit (`fresh: 2`), and the Mac's changed value with
 the original selector. He saw that Apply was disabled and attributed it to
-the Mac edit. Both versions changed line 1 of `html/Use.st`; the explicit
-choice and proposed result still need review.
+the Mac edit. Both versions changed line 1 of `html/Use.st`. With Returned
+iPad selected, Mark correctly read the proposed Mac editor line as
+`Object assert: ((Base fresh: 2) == 12)`. This was a preview check.
 
 ## Hands-on checks already observed
 
