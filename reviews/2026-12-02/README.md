@@ -68,6 +68,11 @@ and applying would put 99 in the editor with 99 still on disk. He left both
 actions unclicked. Mark also found the “Save was blocked” banner very clear.
 The live SAVE check remains open.
 
+In the Git Workset diff mockup, Mark found the file dropdown obvious. With
+HEAD selected for `html/Use.st`, he expected Apply to Editor to replace
+`fresh:` with `old:` in that editor buffer only, preserving disk and staging.
+He left Apply unclicked.
+
 ## Hands-on checks already observed
 
 These observations were made December 1 on the desktop comparison build and, for the return, a physical iPad. The dark file-picker screenshot was accepted for clarity. The wider visual review remains open under UI.
