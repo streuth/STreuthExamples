@@ -88,12 +88,16 @@ preserved the unsaved 24. Review Differences showed Disk 99 and Editor 24.
 Mark clicked Save Editor Version to Disk and saw the editor marked saved.
 An independent read confirmed 24 on disk.
 
+With a new unsaved draft of 25, Mark opened a comparison against disk 99.
+While it was open, disk changed to 100. Save Editor Version to Disk then
+asked Mark to reopen the comparison. He still saw 25 in the editor, and an
+independent read confirmed 100 on disk before reopening.
+
 Mark requested stronger contrast between Disk and Editor and clearer pane
 boundaries. Put “The result matches your editor draft” beside “Preview or
 edit result”, and put the disk-write explanation directly under the Save
-button on the right. Visual acceptance, a second external edit while the
-comparison is open, the changed-result route, and Save All from another tab
-remain open.
+button on the right. Visual acceptance, the changed-result route, and Save All
+from another tab remain open.
 
 ## Hands-on checks already observed
 
