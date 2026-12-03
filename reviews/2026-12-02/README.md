@@ -98,10 +98,16 @@ saw 100 in the preview, clicked “Apply 1 change to editor”, and saw 100 in
 the main editor. An independent read found 100 still on disk. The editor's
 saved/unsaved indicator was not reported.
 
+With Other.st active and an unsaved Main.st draft of 101, Save All named
+Main.st in the conflict dialog. Review Differences opened Main.st with Editor
+101 and Disk 102. An independent read while the comparison was open confirmed
+Main.st still contained 102 and Other.st still contained 1. Saving the reviewed
+draft from this comparison remains to be checked.
+
 Mark requested stronger contrast between Disk and Editor and clearer pane
 boundaries. Put “The result matches your editor draft” beside “Preview or
 edit result”, and put the disk-write explanation directly under the Save
-button on the right. Visual acceptance and Save All from another tab remain open.
+button on the right. Visual acceptance remains open.
 
 ## Hands-on checks already observed
 
