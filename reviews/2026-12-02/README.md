@@ -124,8 +124,9 @@ the link. The Web Host focuses Back to Workspace on entry, and Mark could
 not see a focus indicator during the check. Mark then reported that the
 repeated Return check passed in App Mode. Back in the workspace, Mark
 confirmed that Command-F opened Find and that Command-G and Shift-Command-G
-moved to the next and previous matches for `advance`. Command-S and the
-extra-modifier check are still open.
+moved to the next and previous matches for `advance`. Control-Command-G
+left the current match in place as expected. Mark added the test comment
+to the disposable Workset. The Command-S confirmation is still open.
 
 ## Hands-on checks already observed
 
