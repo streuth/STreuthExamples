@@ -122,8 +122,9 @@ split view. The count after each of two presses and scroll retention still
 need confirmation. In App Mode, Return took him back to the workspace before
 activating the link. The Web Host moves focus to Back to Workspace on entry,
 which would explain the exit if the jump link did not transfer focus to the
-preview. Determine which control has focus after Jump to action before
-retesting Return.
+preview. Mark could not see a focus indicator while checking this in App Mode.
+The next check is whether Return works immediately after one touch activation
+of Advance count.
 
 ## Hands-on checks already observed
 
