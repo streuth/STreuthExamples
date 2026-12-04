@@ -27,7 +27,7 @@ The [original step-by-step worksheet](walkthrough.html) preserves the walkthroug
 | KOAN | On hold until Mark has an uninterrupted session | Packaged desktop catalogue, lesson 35, tutorials and learner state | Copy the entire koans folder into a disposable workspace. Launch the catalogue, find 41 lessons with 14 followed by 16, save a draft in 08, and pass 35 using the SVG repair. Restart and check both states. Reset only the practice 35 and check that its earned pass persists. Run the ordinary guided IDE tour and find the nine tutorials. |
 | HOSTS | On hold until Mark schedules the runners | Native Windows and Linux packaged lessons | Run all 41 offline starters and repairs from each packaged Browser, record versions and results, and check writable workspace isolation. The existing macOS run is [listed by lesson](offline-koan-macos.tsv). |
 | IPAD | Reviewed · touch, App Mode repeated Return, and shortcuts passed | Preview scrolling and Logitech keyboard | Send the [touch](fixtures/PreviewScroll.st) and [keyboard](fixtures/PreviewScrollKeyboard.st) sources as separate practice Worksets. In split view and App Mode, tap the jump link, then activate the action twice. Verify counts 0 → 1 → 2 and stable scroll and focus. On the keyboard use plain Return twice without tapping between presses. Also check Cmd+S, Cmd+F, Cmd+G, Shift+Cmd+G and modifier handling. |
-| NOTICES | Open | Mobile offline Licenses screen and distribution decisions | Turn off networking, open Licenses from the workspace footer, read the notices and close back to the same unsaved draft. Review the mobile repository's outstanding source-companion and distribution questions before a release. |
+| NOTICES | Offline iPad check passed · distribution review open | Mobile offline Licenses screen and distribution decisions | The notices loaded offline, and Close returned to the same unsaved draft. Review the mobile repository's outstanding source-companion and distribution questions before a release. |
 | PAIR | Open · experiment | Decision visualizer, shared route and FSM result history | Run inputs 4 and 6 for −92 and 112. Follow the true and false edges to shared at 10 and done at 20. Run the [dispatch example](fixtures/DispatchExample.st). Distinguish a matched self-transition from an unmatched input at the same state. In the chained history distinguish the second outcome's nil payload from the list-ending nil. |
 | CORE | Open · semantics read-through | Inclusive slices, FSM result and separate runtime experiments | Try `{10, 20, 30, 40} from: 2 to: 4` and `from: 2 to: 2`, expecting three items and one item. Read the [dispatch example](fixtures/DispatchExample.st) on desktop or iSTreuth. Check the core repository handoff for experimental debugger and allocation paths before promoting any. |
 | APP | Open · prototype | Independent Counter | Launch the sample directly in the simulator, tap twice for 0 → 1 → 2, terminate and reopen for 0. Confirm that it makes sense as a standalone app. |
@@ -130,6 +130,10 @@ to the disposable Workset and confirmed that Command-S showed
 “Saved iPad copy: Main.st”. This completes the shortcut checks. Split-view
 Return was reported working; the two-press count and scroll behavior were
 explicitly confirmed in App Mode.
+
+With networking off, Mark confirmed the Software licenses screen loaded.
+Closing it returned to the same disposable editor draft with the unsaved
+comment intact. The source-companion and distribution decisions remain open.
 
 ## Hands-on checks already observed
 
