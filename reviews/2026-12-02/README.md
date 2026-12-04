@@ -115,7 +115,11 @@ button on the right. Visual acceptance remains open.
 
 Mark reported that `PreviewScrollTouch` passed in split view and App Mode,
 including the fresh Run after returning to the workspace. The installed
-build revision was not recorded. The Logitech checks are next.
+build revision was not recorded.
+
+Mark confirmed that Logitech Return worked with `PreviewScrollKeyboard` in
+the split-view check. The count after each of two presses, scroll retention,
+and the App Mode keyboard check are still to be confirmed.
 
 ## Hands-on checks already observed
 
