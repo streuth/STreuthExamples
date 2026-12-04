@@ -122,8 +122,10 @@ split view. In App Mode, Return initially took him back to the workspace.
 Mark then confirmed that tapping Jump to action first let Return activate
 the link. The Web Host focuses Back to Workspace on entry, and Mark could
 not see a focus indicator during the check. Mark then reported that the
-repeated Return check passed in App Mode. The remaining shortcut checks
-are still open.
+repeated Return check passed in App Mode. Back in the workspace, Mark
+confirmed that Command-F opened Find and that Command-G and Shift-Command-G
+moved to the next and previous matches for `advance`. Command-S and the
+extra-modifier check are still open.
 
 ## Hands-on checks already observed
 
